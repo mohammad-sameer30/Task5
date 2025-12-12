@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="main.css" />
+  <link rel="stylesheet" href="layout.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body class="theme--light">
+
+  <header class="site-header header">
+    <div class="header__inner">
+      <h1 class="header__title">Shaik Mohammad Sameer</h1>
+      <button class="header__theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        🌙
+      </button>
+      <nav class="header__nav nav">
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#skills">Skills</a>
+        <a class="nav__link" href="#projects">Projects</a>
+        <a class="nav__link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section id="about" class="section section--hero hero">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <h2 class="section__title">About Me</h2>
+          <p class="hero__text">
+            Hello! I'm Mohammad Sameer, passionate about programming.
+            I enjoy building things with Python, C, and modern web technologies.
+          </p>
+        </div>
+        <div class="hero__image-wrapper">
+         <img src="profile.jpg" alt="Profile picture of Mohammad Sameer" class="hero__image" />
+         <style>
+           .hero__image {
+             width: 100px;
+             height: 90px;
+           }
+         </style>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <h2 class="section__title">Skills</h2>
+      <ul class="skills__list">
+        <li class="skills__item">C, Python, HTML, CSS, Data Structures</li>
+        <li class="skills__item">MySQL</li>
+        <li class="skills__item">MS Office</li>
+        <li class="skills__item">Basic Cloud Computing Concepts</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section projects">
+      <h2 class="section__title">Projects</h2>
+      <p class="section__subtitle">Some things I have worked on recently.</p>
+      <div class="projects__grid">
+        <article class="projects__card project-card">
+          <h3 class="project-card__title">E-Commerce Website</h3>
+          <p class="project-card__text">
+            E-commerce site built using Python and basic web technologies, focusing on clean
+            layout and simple user flow.
+          </p>
+          <a href="#" class="project-card__link">View Details</a>
+        </article>
+        <!-- You can add more project-card blocks here -->
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 class="section__title">Contact Me</h2>
+      <div class="contact__grid">
+        <form class="contact__form" id="contact-form">
+          <label class="contact__label" for="name">Name</label>
+          <input class="contact__input" type="text" id="name" name="name" />
+
+          <label class="contact__label" for="email">Email</label>
+          <input class="contact__input" type="email" id="email" name="email" />
+
+          <label class="contact__label" for="message">Message</label>
+          <textarea class="contact__textarea" id="message" name="message"></textarea>
+
+          <button class="contact__button btn btn--primary" type="submit">
+            Send Message
+          </button>
+        </form>
+
+        <div class="contact__info">
+          <p class="contact__text">
+            Open to internships, entry-level roles, and interesting projects in programming,
+            web development, and cloud computing.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer footer">
+    <p class="footer__text">&copy; 2025 Mohammad Sameer</p>
+  </footer>
+
+  <script src="switcher.js"></script>
+</body>
+</html>
